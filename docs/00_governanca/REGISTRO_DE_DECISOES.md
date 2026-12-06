@@ -1,7 +1,7 @@
 # Registro de Decisões — Click Mais OS
 
 Status: homologated  
-Atualizado em: 2026-10-10
+Atualizado em: 2026-12-06
 
 Este arquivo registra decisões humanas funcionais e arquiteturais em linguagem curta. ADRs detalham decisões arquiteturais quando necessário.
 
@@ -23,6 +23,9 @@ Este arquivo registra decisões humanas funcionais e arquiteturais em linguagem 
 | DEC-014 | O Projeto Executivo pode detalhar decisões homologadas, mas qualquer mudança exige registro explícito e, quando arquitetural, ADR. | homologated | governança |
 | DEC-015 | Para eventos com data registrada, programar a entrega do link OneDrive para 12h do dia calendário seguinte à data da festa, no fuso America/Sao_Paulo; executar o envio quando a pasta estiver pronta e vinculada ao evento. | homologated | detalha ADR-0004; workflow CM-WF-140 |
 | DEC-016 | Entregar ao cliente um link OneDrive padrão “Anyone/qualquer pessoa com o link”, somente para visualização, com download permitido; não exigir autenticação ou identidade do destinatário. O cliente recebe o link pelo WhatsApp e pode repassá-lo; qualquer pessoa que o obtenha poderá acessar as fotos. | homologated | detalha ADR-0004; workflow CM-WF-140 |
+| DEC-017 | Para eventos com data registrada, o marco de entrega passa a ser a virada da meia-noite do dia seguinte à festa, e o envio só ocorre na janela 08:00–09:59 America/Sao_Paulo. Fora da janela nada é enviado e o lote não se perde. Substitui a hora fixa de 12h de DEC-015. | homologated | substitui DEC-015 |
+| DEC-018 | O link da pasta do evento é obtido sem credencial própria do fluxo, pelo verbo “Copiar Link” do cliente do OneDrive já autenticado na máquina; não há login, OAuth nem app registrado. O escopo do link permanece o de DEC-016. Ver ADR-0007. | homologated | detalha DEC-016; ADR-0007 |
+| DEC-019 | A entrega pós-evento é considerada concluída somente com as duas condições no board 3.1: etiqueta `link one - ok` no card e card na coluna CONCLUIDOS. Etiqueta sem envio comprovado no ledger é divergência reportada, nunca reenvio ao cliente. | homologated | detalha ADR-0004; DEC-015 substituída por DEC-017 |
 
 ## Regra de alteração
 
