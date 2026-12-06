@@ -1,5 +1,15 @@
 # Changelog do Projeto — Click Mais OS
 
+## 2026-12-06 — Entrega pós-evento automática e Atlas v1.1.0
+
+- Registradas **DEC-017** (marco na virada da meia-noite do dia seguinte e envio restrito à janela 08:00–09:59), **DEC-018** (link obtido sem credencial própria do fluxo) e **DEC-019** (conclusão da entrega exige etiqueta `link one - ok` **e** card em CONCLUIDOS). DEC-017 substitui a hora fixa de 12h de DEC-015, que permanece no registro como histórico.
+- Criada a **ADR-0007** para o mecanismo de obtenção do link: verbo “Copiar Link” do cliente do OneDrive já autenticado na máquina, sem login, OAuth ou app registrado; escopo do link inalterado em relação a DEC-016.
+- Motivo medido: o resolvedor por navegador exigia login manual e acumulou **21 rodadas sem nenhum link criado e sem nenhum envio**; a correção do fluxo dependia de pessoa física, o que anulava a automação.
+- O álbum do Facebook deixou de fazer parte da mensagem de entrega; a avaliação Google passou a ter redação única para todos os serviços.
+- A pasta do evento é entregue sem os sidecars `.xml` (o cliente os confundia com foto corrompida).
+- Atlas Operacional atualizado para a edição **v1.1.0** (snapshot `CM-ATLAS-1aab9835e943`, 318 componentes): jobs 08:05/09:45, marco 00:00, resolvedor sem credencial, limpeza de XML e marcador final; a lacuna de login no OneDrive (PV-GRAPH) passa a **resolvida**. Pacotes de `cm-bi` e `cm-co` regerados a partir da própria ferramenta.
+- Nenhuma mensagem de cliente foi disparada por esta mudança de governança; o primeiro ciclo na janela nova é 06/12/2026 08:05.
+
 ## 2026-11-26 — Atlas Operacional registrado para rastreabilidade
 
 - Registrado o Atlas Operacional Click Mais v1.0 (snapshot `CM-ATLAS-812448a3834c`), ferramenta local que consolida os dez blueprints de departamento em mapa navegável de exploração, análise e desenho.
