@@ -1,5 +1,11 @@
 # Changelog do Projeto — Click Mais OS
 
+## 2026-12-16 — Atlas v1.2.0: fluxo de troca de arte do Print Layout e pendência de dono
+
+- Atlas Operacional atualizado para a edição **v1.2.0** (snapshot `CM-ATLAS-0c54b88720c0`, 318 componentes · 61 fluxos · 97 lacunas): novo fluxo `f/arte/troca-arte-print-layout` registra o procedimento de troca de arte do Print Layout do DSLR Remote Pro (pipeline `breeze_pipeline.py`: cartão do Trello 4 - ARTE → capa/prints → leitura → registro do Breeze + overlay.png → verificação, ~15 s).
+- Nova lacuna `l/arte/L7` (P1, pendência de decisão): o pipeline roda no perfil default do Hermes; falta decidir o departamento dono (cm-arte, cm-operacao ou novo departamento/agente) e levar a skill `photobooth-software-integration` para o perfil eleito.
+- Nenhuma mudança de fluxo de cliente; os pacotes de BI/CO seguem os da entrega v1.1.0 (06/12/2026).
+
 ## 2026-12-06 — Entrega pós-evento automática e Atlas v1.1.0
 
 - Registradas **DEC-017** (marco na virada da meia-noite do dia seguinte e envio restrito à janela 08:00–09:59), **DEC-018** (link obtido sem credencial própria do fluxo) e **DEC-019** (conclusão da entrega exige etiqueta `link one - ok` **e** card em CONCLUIDOS). DEC-017 substitui a hora fixa de 12h de DEC-015, que permanece no registro como histórico.
