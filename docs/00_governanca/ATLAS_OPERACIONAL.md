@@ -1,9 +1,9 @@
 # Atlas Operacional Click Mais — registro de governança
 
 Status: homologated
-Data: 2026-12-16
+Data: 2026-12-21
 Artefato: `clickmaiscabine/atlas-operacional` (repositório privado)
-Snapshot: `CM-ATLAS-0c54b88720c0` · versão 1.2.0 · edição documental de 21–24/11/2026, atualizada em 16/12/2026 (318 componentes · 61 fluxos · 97 lacunas)
+Snapshot: `CM-ATLAS-bf6b72cb197a` · versão 1.5.0 · edição documental de 21–24/11/2026, atualizada em 21/12/2026 (323 componentes · 63 fluxos · 106 lacunas)
 
 ## O que é
 
