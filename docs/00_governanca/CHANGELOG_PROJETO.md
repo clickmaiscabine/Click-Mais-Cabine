@@ -1,5 +1,12 @@
 # Changelog do Projeto — Click Mais OS
 
+## 2026-12-21 — Atlas v1.5.0: CMC-GIE e as edições do dia
+
+- Atlas Operacional atualizado para a edição **v1.5.0** (snapshot `CM-ATLAS-bf6b72cb197a`, 323 componentes · 63 fluxos · 106 lacunas · 13 conciliações · 9 regras): registro do **CMC-GIE — Gestão Integrada de Evidências** (captura de mídia do WhatsApp em chat de contrato ativo, extração com OCR local, associação sinal/saldo/parcela N, evidência imutável `ev:<sha256>`, estados de pagamento com histórico, estorno bancário, quitação derivada e E15 no OCCV, cobranças registradas, cron de 15 min).
+- Regra `reg/09` (comprovante documenta, livro concilia); conciliação `x/13` (P1); lacunas `l/financeiro/g22`–`g25` (whitelist 6/7 contratos; sessão Baileys é ponto único; crons do cm-financeiro com falha de entrega; estorno sem caso real).
+- Esta publicação cobre também as edições **v1.3.0** (ingestão financeira Quati, CMC-FIN-INGESTAO-V1; `reg/07`) e **v1.4.0** (política de dois remetentes, antispam, duas fontes; `reg/08`; `g18`–`g21`; `g17` encerrada), de 21/12/2026, ainda não refletidas neste ponteiro.
+- Nenhuma mudança de fluxo de cliente; os pacotes de BI/CO seguem os da entrega v1.1.0 (06/12/2026).
+
 ## 2026-12-16 — Atlas v1.2.0: fluxo de troca de arte do Print Layout e pendência de dono
 
 - Atlas Operacional atualizado para a edição **v1.2.0** (snapshot `CM-ATLAS-0c54b88720c0`, 318 componentes · 61 fluxos · 97 lacunas): novo fluxo `f/arte/troca-arte-print-layout` registra o procedimento de troca de arte do Print Layout do DSLR Remote Pro (pipeline `breeze_pipeline.py`: cartão do Trello 4 - ARTE → capa/prints → leitura → registro do Breeze + overlay.png → verificação, ~15 s).
