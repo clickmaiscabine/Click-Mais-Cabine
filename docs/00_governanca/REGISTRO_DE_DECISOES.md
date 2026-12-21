@@ -1,7 +1,7 @@
 # Registro de Decisões — Click Mais OS
 
 Status: homologated  
-Atualizado em: 2026-12-06
+Atualizado em: 2026-12-21
 
 Este arquivo registra decisões humanas funcionais e arquiteturais em linguagem curta. ADRs detalham decisões arquiteturais quando necessário.
 
@@ -26,6 +26,7 @@ Este arquivo registra decisões humanas funcionais e arquiteturais em linguagem 
 | DEC-017 | Para eventos com data registrada, o marco de entrega passa a ser a virada da meia-noite do dia seguinte à festa, e o envio só ocorre na janela 08:00–09:59 America/Sao_Paulo. Fora da janela nada é enviado e o lote não se perde. Substitui a hora fixa de 12h de DEC-015. | homologated | substitui DEC-015 |
 | DEC-018 | O link da pasta do evento é obtido sem credencial própria do fluxo, pelo verbo “Copiar Link” do cliente do OneDrive já autenticado na máquina; não há login, OAuth nem app registrado. O escopo do link permanece o de DEC-016. Ver ADR-0007. | homologated | detalha DEC-016; ADR-0007 |
 | DEC-019 | A entrega pós-evento é considerada concluída somente com as duas condições no board 3.1: etiqueta `link one - ok` no card e card na coluna CONCLUIDOS. Etiqueta sem envio comprovado no ledger é divergência reportada, nunca reenvio ao cliente. | homologated | detalha ADR-0004; DEC-015 substituída por DEC-017 |
+| DEC-020 | O livro financeiro só é confirmado por extrato bancário. A notificação financeira diária de fonte externa (protocolo CMC-FIN-INGESTAO-V1) é evidência documental complementar: tem ledger próprio, validação de integridade, quarentena e idempotência, não lança no livro e não concilia sozinha. Remetentes autorizados, endereços e detalhes operacionais ficam somente no ambiente privado. | homologated | nova; ADR-0008 |
 
 ## Regra de alteração
 

@@ -172,6 +172,11 @@
         "id": "ADR-0007",
         "path": "docs/decisions/ADR-0007_obtencao-do-link-onedrive-sem-credencial.md",
         "status": "homologated"
+      },
+      {
+        "id": "ADR-0008",
+        "path": "docs/decisions/ADR-0008_notificacao-financeira-externa-evidencia-complementar.md",
+        "status": "homologated"
       }
     ],
     "architecture_docs": [
