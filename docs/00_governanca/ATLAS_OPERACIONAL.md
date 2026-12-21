@@ -3,7 +3,7 @@
 Status: homologated
 Data: 2026-12-21
 Artefato: `clickmaiscabine/atlas-operacional` (repositório privado)
-Snapshot: `CM-ATLAS-bf6b72cb197a` · versão 1.5.0 · edição documental de 21–24/11/2026, atualizada em 21/12/2026 (323 componentes · 63 fluxos · 106 lacunas)
+Snapshot: `CM-ATLAS-efa7a8efabdb` · versão 1.6.0 · edição documental de 21–24/11/2026, atualizada em 21/12/2026 (354 componentes · 69 fluxos · 111 lacunas)
 
 ## O que é
 
