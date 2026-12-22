@@ -1,5 +1,11 @@
 # Changelog do Projeto — Click Mais OS
 
+## 2026-12-21 — Atlas v1.9.0: carregamento das artes no dia da festa por etiqueta do cartão (Breeze, Cabine IA, LumaBooth); cadeia links → site → QR → bio
+
+- Atlas Operacional atualizado para a edição **v1.9.0** (snapshot `CM-ATLAS-287e2a0f98fd`, 357 componentes · 70 fluxos · 115 lacunas · 16 conciliações · 20 regras): o **carregamento das artes nos softwares no dia da festa** é do **cm-operacao** — o mesmo responsável por carregar a arte da cabine de fotos no DSLR Remote Pro (Breeze) — e é determinado pela **etiqueta do cartão** no Trello `4 - ARTE`: Tótem (arte no Breeze); CABINE DE FOTOS (Breeze do operador indicado); Set fotográfico (Breeze do operador indicado); **Cabine IA** (preset de layout de 1 foto no Breeze + painel Eventos do software Cabine IA: opção A — 3 variações do mesmo estilo, B — 3 estilos diferentes, C — 3 enquadramentos; e Temas — 1, 2 ou 3 imagens, 1 container por tema); **Plataforma 360** via LumaBooth (template e áudio).
+- Registradas a regra **`reg/20`**, o fluxo **`f/operacao/carregamento_festa`** (etiqueta → arte → Breeze → Cabine IA → LumaBooth → links da festa → botões encadeados do site no GitHub → QR → link da bio do Instagram via e-mail ao Quati), os componentes `c/operacao/carregamento_artes`, `c/operacao/cabine_ia` e `c/operacao/lumabooth`, as relações `r/44`–`r/45` e as lacunas `l/operacao/etiquetas_board` (etiquetas CABINE IA e SET FOTOGRÁFICO ainda não existem no board 4 - ARTE) e `l/operacao/lumabooth_seq` (sequência homologada do LumaBooth não documentada). Skill **`carregamento-artes-evento`** entregue ao perfil cm-operacao.
+- Nenhuma mudança de fluxo de cliente; pacotes de BI e CO regerados na edição privada (os da v1.8.0 arquivados).
+
 ## 2026-12-21 — Atlas v1.8.0: bp-infra v1.0.1 homologado pelo CO incorporado ao ORIGINAL_DOCS
 
 - Atlas Operacional atualizado para a edição **v1.8.0** (snapshot `CM-ATLAS-71336d0858c7`, 354 componentes · 69 fluxos · 113 lacunas · 16 conciliações · 19 regras): o **bp-infra v1.0.1** (16.360 B · sha256 `6660aee3…45b0`) foi **homologado pelo CO em 21/12/2026** (cartão `t_464a196b`; parecer da v1.0.0 em `t_6dfa7138`) e incorporado ao `ORIGINAL_DOCS` (agora 11 documentos originais); a fonte `bp-infra` passa a apontar a v1.0.1 e a lacuna `l/infra/02` (pendência de homologação) fica **resolvida**.
