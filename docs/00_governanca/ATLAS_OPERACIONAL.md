@@ -3,7 +3,7 @@
 Status: homologated
 Data: 2026-12-21
 Artefato: `clickmaiscabine/atlas-operacional` (repositório privado)
-Snapshot: `CM-ATLAS-9f22f22bf419` · versão 1.7.0 · edição documental de 21–24/11/2026, atualizada em 21/12/2026 (354 componentes · 69 fluxos · 113 lacunas · 19 regras)
+Snapshot: `CM-ATLAS-71336d0858c7` · versão 1.8.0 · edição documental de 21–24/11/2026, atualizada em 21/12/2026 (354 componentes · 69 fluxos · 113 lacunas · 19 regras; 11 documentos originais no ORIGINAL_DOCS, bp-infra v1.0.1 homologado pelo CO em 21/12/2026)
 
 ## O que é
 

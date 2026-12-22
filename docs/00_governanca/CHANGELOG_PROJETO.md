@@ -1,5 +1,11 @@
 # Changelog do Projeto — Click Mais OS
 
+## 2026-12-21 — Atlas v1.8.0: bp-infra v1.0.1 homologado pelo CO incorporado ao ORIGINAL_DOCS
+
+- Atlas Operacional atualizado para a edição **v1.8.0** (snapshot `CM-ATLAS-71336d0858c7`, 354 componentes · 69 fluxos · 113 lacunas · 16 conciliações · 19 regras): o **bp-infra v1.0.1** (16.360 B · sha256 `6660aee3…45b0`) foi **homologado pelo CO em 21/12/2026** (cartão `t_464a196b`; parecer da v1.0.0 em `t_6dfa7138`) e incorporado ao `ORIGINAL_DOCS` (agora 11 documentos originais); a fonte `bp-infra` passa a apontar a v1.0.1 e a lacuna `l/infra/02` (pendência de homologação) fica **resolvida**.
+- A observação do monitor do Canal Condutor (`j/infra/01`, cron `14bce2884a96`) foi corrigida: é **script-gate** (`no_agent=false`, `canal_condutor_check.py` devolve `wakeAgent=false` sem envelope e só acorda o agente com envelope pendente) — não um job `no_agent; sem LLM`.
+- Nenhuma mudança de fluxo de cliente; pacotes de BI e CO regerados na edição privada (os da v1.7.0 ficaram arquivados).
+
 ## 2026-12-21 — Atlas v1.6.0: distribuição de frentes, linha 09 Infraestrutura e Quati (Muse); DEC-020 e ADR-0008
 
 - Atlas Operacional atualizado para a edição **v1.6.0** (snapshot `CM-ATLAS-0ce014b0a62d`, 354 componentes · 69 fluxos · 111 lacunas · 16 conciliações · 16 regras · 10 grupos · 11 perfis): nova linha **09 Infraestrutura** (Hermes default como responsável técnico; CO como supervisor), **Quati (Muse)** registrado como agente externo declarado (estado cinza: declarado não é verificado) com interfaces em financeiro, pós-venda, operação, marketing e CO, e a **distribuição de donos das frentes novas** de 21/12 (arte/vídeo, layout da cabine, aplicação no Breeze, estoque e custo, sites de entrega, GIE, canal WhatsApp e departamento 06). Regras `reg/10`–`reg/16`; conciliações `x/14`–`x/16`; lacunas `l/infra/01`, `l/infra/02`, `l/financeiro/quati_horario`, `l/operacao/estoque`, `l/marketing/video_custo`; lacunas `l/arte/L7` e `l/co/L-CEO-05` e conciliação `x/01` encerradas pela decisão de 21/12/2026.
